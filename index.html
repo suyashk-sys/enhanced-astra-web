@@ -1,195 +1,41 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f1f2ef">
-  <meta name="description" content="ASTRA is a Quadplane VTOL UAV project developed at VPKBIET, Baramati, for aerial mapping and surveying.">
-  <title>ASTRA — Engineering flight. Mapping possibilities.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="intro" id="intro" aria-hidden="true">
-    <div class="intro-grid"></div>
-    <div class="intro-mark">A<span>.</span></div>
-    <div class="intro-line"></div>
-    <p>AN AERIAL SYSTEMS PROJECT</p>
-  </div>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASTRA | Quadplane VTOL UAV</title>
+<meta name="description" content="ASTRA is a Quadplane VTOL UAV developed at VPKBIET, Baramati, for aerial mapping and surveying.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header><a class="mark" href="#home">ASTRA</a><button id="menu" aria-expanded="false">Menu</button>
+<nav><a href="#home">Home</a><a href="#aircraft">The aircraft</a><a href="#engineering">Engineering</a><a href="#applications">Applications</a><a href="#journey">Journey</a><a href="#team">Team</a><a href="#guides">Guides</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section id="home"><button id="skip">Skip intro</button>
+<svg class="draw" viewBox="0 0 800 500" aria-hidden="true"><circle cx="400" cy="250" r="190" pathLength="1"/><circle cx="400" cy="250" r="235" pathLength="1"/><path pathLength="1" d="M60 250H740M400 20V480"/></svg>
+<div class="title"><h1>ASTRA</h1><p>Engineering flight. Mapping possibilities.</p></div>
+<figure id="hero"><figcaption>Aircraft render coming soon</figcaption></figure>
+<div class="chips"><div>Configuration<b>Quadplane, lift + cruise</b></div><div>Primary mission<b>Aerial mapping</b></div><div>Current stage<b>Flight testing</b></div></div>
+<a class="scroll" href="#aircraft">Scroll to explore</a></section>
 
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="ASTRA home">ASTRA<span>.</span></a>
-    <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="#aircraft">Aircraft</a><a href="#engineering">Engineering</a><a href="#applications">Applications</a><a href="#visuals">Gallery</a><a href="#journey">Development</a><a href="#team">Team</a>
-    </nav>
-    <a class="nav-cta" href="#contact">Explore project <span>↗</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
-  </header>
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#aircraft">Aircraft</a><a href="#engineering">Engineering</a><a href="#applications">Applications</a><a href="#visuals">Gallery</a><a href="#journey">Development</a><a href="#team">Team</a><a href="#contact">Contact</a>
-  </div>
+<section id="aircraft"><h2>The aircraft</h2><p class="lead">ASTRA is a Quadplane: it takes off and lands vertically like a multirotor, then cruises on a fixed wing.</p>
+<ol class="cards"><li><h3>Vertical take-off</h3><p>Lift rotors raise the aircraft.</p></li><li><h3>Transition</h3><p>Forward thrust builds airspeed until the wing takes the load.</p></li><li><h3>Mapping cruise</h3><p>Wing-borne flight over the survey area.</p></li><li><h3>Return and land</h3><p>Transition back to rotor lift and descend.</p></li></ol>
+<h3>Explore the components</h3><div id="explorer"></div><div id="tabs"></div><div id="panel" aria-live="polite"></div>
+<h3>Technical specifications</h3><dl id="specs"></dl></section>
 
-  <main>
-    <section class="hero section-shell" id="home">
-      <div class="hero-topline">
-        <span class="eyebrow"><b class="live-dot"></b> VPKBIET · BARAmati · INDIA</span>
-        <span class="eyebrow mono">UAV PROJECT / 2026</span>
-      </div>
-      <div class="hero-copy">
-        <p class="kicker">QUADPLANE · LIFT + CRUISE</p>
-        <h1>Engineering flight.<br><em>Mapping possibilities.</em></h1>
-        <p class="hero-desc">An experimental VTOL aerial platform being developed for efficient aerial mapping and surveying.</p>
-      </div>
+<section id="engineering"><h2>Engineering &amp; technology</h2><p class="lead">The disciplines behind the airframe.</p><div class="cards">
+<article><h3>Aerodynamic design</h3><p>Balancing lift, drag and stability across hover and cruise.</p></article>
+<article><h3>Wing &amp; airfoil</h3><p>Planform and airfoil development for efficient cruise.</p></article>
+<article><h3>Propulsion</h3><p>Separate vertical-lift and forward-thrust systems.</p></article>
+<article><h3>Structures</h3><p>A light airframe that carries rotor and wing loads.</p></article>
+<article><h3>CAD modelling</h3><p>Digital design of parts and assemblies before manufacture.</p></article>
+<article><h3>Avionics</h3><p>Flight control, power and communication electronics.</p></article>
+<article><h3>Payload integration</h3><p>Accommodating mapping equipment within weight and balance limits.</p></article></div>
+<h3>CAD gallery</h3><div class="gallery" id="cad"></div><h3>Flight testing</h3><div class="gallery" id="flight"></div></section>
 
-      <div class="aircraft-stage">
-        <div class="stage-glow"></div>
-        <div class="stage-ring ring-one"></div><div class="stage-ring ring-two"></div>
-        <div class="stage-axis axis-x"></div><div class="stage-axis axis-y"></div>
-        <svg class="aircraft aircraft-vector" viewBox="0 0 1000 500" role="img" aria-label="Original stylised top-view illustration of a quadplane VTOL aircraft">
-          <defs>
-            <linearGradient id="carbon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#59615d"/><stop offset=".28" stop-color="#171d1a"/><stop offset=".62" stop-color="#343c38"/><stop offset="1" stop-color="#0d1210"/></linearGradient>
-            <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#65716a"/><stop offset=".45" stop-color="#242c28"/><stop offset="1" stop-color="#111714"/></linearGradient>
-            <filter id="planeShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="13"/></filter>
-          </defs>
-          <ellipse cx="500" cy="260" rx="350" ry="105" fill="#1c2922" opacity=".16" filter="url(#planeShadow)"/>
-          <!-- lift arms -->
-          <g stroke="#202925" stroke-width="15" stroke-linecap="round"><path d="M300 160 L700 340"/><path d="M300 340 L700 160"/></g>
-          <g stroke="#84938a" stroke-width="3" opacity=".65"><path d="M300 160 L700 340"/><path d="M300 340 L700 160"/></g>
-          <!-- fixed wing -->
-          <path d="M490 52 Q500 35 510 52 L562 200 L562 300 L510 448 Q500 465 490 448 L438 300 L438 200 Z" fill="url(#wing)" stroke="#111814" stroke-width="5"/>
-          <path d="M500 62 L500 438" stroke="#9aa69e" stroke-width="2" opacity=".55"/>
-          <path d="M451 205 L549 205 M451 295 L549 295" stroke="#7f8b83" stroke-width="2" opacity=".45"/>
-          <!-- fuselage -->
-          <path d="M500 42 C482 70 474 125 475 185 L478 335 C480 393 489 440 500 458 C511 440 520 393 522 335 L525 185 C526 125 518 70 500 42Z" fill="url(#carbon)" stroke="#0c120f" stroke-width="4"/>
-          <path d="M500 65 C491 90 489 129 490 175 L492 330 C493 378 496 412 500 430 C504 412 507 378 508 330 L510 175 C511 129 509 90 500 65Z" fill="#9aa49d" opacity=".17"/>
-          <path d="M483 180 Q500 164 517 180 L514 242 Q500 254 486 242Z" fill="#aab4ad" opacity=".24"/>
-          <!-- tailplane -->
-          <path d="M458 378 L542 378 L565 417 L500 402 L435 417Z" fill="#202925" stroke="#111814" stroke-width="4"/>
-          <!-- four lift motor pods -->
-          <g fill="#171e1a" stroke="#68766d" stroke-width="3">
-            <circle cx="300" cy="160" r="27"/><circle cx="700" cy="160" r="27"/>
-            <circle cx="300" cy="340" r="27"/><circle cx="700" cy="340" r="27"/>
-          </g>
-          <g stroke="#aab5ad" stroke-width="4" stroke-linecap="round">
-            <path d="M265 160 H335 M300 125 V195"/><path d="M665 160 H735 M700 125 V195"/>
-            <path d="M265 340 H335 M300 305 V375"/><path d="M665 340 H735 M700 305 V375"/>
-          </g>
-          <!-- rear cruise propeller -->
-          <g transform="translate(500 458)" stroke="#25302a" stroke-width="7" stroke-linecap="round"><path d="M-3 -37 Q-17 -67 0 -88 Q17 -67 3 -37"/><path d="M-3 37 Q-17 67 0 88 Q17 67 3 37"/></g>
-          <circle cx="500" cy="458" r="9" fill="#a5b4aa" stroke="#1b241f" stroke-width="4"/>
-          <!-- fine engineering details -->
-          <path d="M465 225 L535 225 M466 275 L534 275" stroke="#b2bdb5" stroke-width="2" opacity=".35"/>
-          <circle cx="500" cy="112" r="5" fill="#a8b8ad"/>
-        </svg>
-        <span class="stage-index mono">AIRFRAME / 01</span>
-        <span class="stage-caption mono">LIFT + CRUISE CONFIGURATION</span>
+<section id="applications"><h2>Applications</h2><p class="lead">These are intended applications. They are goals, not yet validated capabilities.</p><div class="cards">
+<article><h3>Aerial mapping</h3><p>Overlapping imagery for site maps.</p></article><article><h3>Land surveying</h3><p>A wider view of parcels and terrain.</p></article><article><h3>Construction monitoring</h3><p>Repeat flights to follow progress.</p></article><article><h3>Infrastructure inspection</h3><p>Visual checks of hard-to-reach assets.</p></article><article><h3>Terrain analysis</h3><p>Surface models from aerial data.</p></article></div></section>
 
-        <button class="hotspot hs-wing" data-title="FIXED-WING PLATFORM" data-copy="The wing supports efficient forward flight and provides the platform for covering survey areas." aria-label="Fixed wing information"><span></span><b>01</b><i>FIXED-WING PLATFORM</i></button>
-        <button class="hotspot hs-lift" data-title="VERTICAL LIFT SYSTEM" data-copy="Dedicated lift propulsors provide vertical take-off and landing capability. The exact propulsion specifications will be added after validation." aria-label="Vertical lift information"><span></span><b>02</b><i>VERTICAL LIFT</i></button>
-        <button class="hotspot hs-cruise" data-title="CRUISE PROPULSION" data-copy="A separate forward propulsion system is intended to provide thrust during conventional forward flight." aria-label="Cruise propulsion information"><span></span><b>03</b><i>CRUISE PROPULSION</i></button>
-        <button class="hotspot hs-fuselage" data-title="AIRFRAME & AVIONICS" data-copy="The central fuselage houses the aircraft's structural systems and provides space for avionics and mission equipment." aria-label="Airframe information"><span></span><b>04</b><i>AIRFRAME & AVIONICS</i></button>
-        <div class="hotspot-card" id="hotspotCard" role="status"><button id="hotspotClose" aria-label="Close">×</button><small>ASTRA / COMPONENT NOTE</small><strong id="hotspotTitle">SELECT A CALLOUT</strong><p id="hotspotCopy">Explore the aircraft by selecting one of the technical labels.</p></div>
-      </div>
-
-      <div class="hero-bottom">
-        <p class="hero-note">A student-led aerospace engineering project<br>developed at VPKBIET, Baramati.</p>
-        <a class="scroll-cue" href="#aircraft"><span>SCROLL TO EXPLORE</span><b>↓</b></a>
-        <div class="hero-stats"><div><strong>VTOL</strong><small>CONFIGURATION</small></div><div><strong>UAV</strong><small>PLATFORM</small></div><div><strong>TEST</strong><small>DEVELOPMENT STAGE</small></div></div>
-      </div>
-    </section>
-
-    <section class="intro-strip">
-      <p class="eyebrow">01 / PROJECT OVERVIEW</p>
-      <div><h2>Take off vertically.<br><em>Think beyond the runway.</em></h2><p>ASTRA explores the potential of a Quadplane architecture: combining vertical take-off and landing flexibility with fixed-wing forward flight for aerial data collection.</p></div>
-    </section>
-
-    <section class="content-section section-shell" id="aircraft">
-      <div class="section-heading"><div><p class="eyebrow">02 / THE AIRCRAFT</p><h2>One aircraft.<br><em>Two flight modes.</em></h2></div><p class="section-intro">A lift + cruise configuration separates the vertical-lift task from the forward-flight task.</p></div>
-      <div class="mode-grid">
-        <article class="mode-card"><span class="number mono">01</span><div class="mode-icon">↟</div><h3>Vertical take-off</h3><p>Dedicated lift propulsion enables vertical departure and landing without a conventional runway.</p><small>HOVER / TAKE-OFF / LANDING</small></article>
-        <article class="mode-card dark-card"><span class="number mono">02</span><div class="mode-icon">↗</div><h3>Forward flight</h3><p>The fixed wing supports forward flight, with a separate cruise propulsion system.</p><small>TRANSITION / CRUISE</small></article>
-      </div>
-      <div class="note-line"><span class="note-mark">i</span><p>Aircraft performance figures and detailed specifications will be published after they are verified against design records and flight-test data.</p></div>
-    </section>
-
-    <section class="engineering-section" id="engineering">
-      <div class="section-shell">
-        <div class="section-heading"><div><p class="eyebrow">03 / ENGINEERING</p><h2>Designed with intent.<br><em>Refined through testing.</em></h2></div><p class="section-intro">A multidisciplinary engineering effort spanning aircraft design, mechanical systems and electronics.</p></div>
-        <div class="engineering-list">
-          <article><span>01</span><div><h3>Aerodynamics & flight performance</h3><p>Wing configuration, aerodynamic behaviour and flight-performance evaluation.</p></div><b>↗</b></article>
-          <article><span>02</span><div><h3>Mechanical design & airframe</h3><p>CAD development, structural arrangement and integration of aircraft components.</p></div><b>↗</b></article>
-          <article><span>03</span><div><h3>Avionics & electronics</h3><p>Electronic systems, sensing and integration pathways for the aircraft.</p></div><b>↗</b></article>
-          <article><span>04</span><div><h3>Embedded systems & communication</h3><p>Embedded electronics and communication architecture for future system integration.</p></div><b>↗</b></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="content-section section-shell" id="applications">
-      <div class="section-heading"><div><p class="eyebrow">04 / MISSION SPACE</p><h2>Built to see<br><em>the bigger picture.</em></h2></div><p class="section-intro">ASTRA's primary intended mission is aerial mapping and surveying, with potential applications across land and infrastructure.</p></div>
-      <div class="application-grid">
-        <article class="application-card app-large"><div class="app-art terrain-art"><span class="contour c1"></span><span class="contour c2"></span><span class="contour c3"></span><span class="map-pin">+</span></div><div><small>APPLICATION / 01</small><h3>Aerial mapping</h3><p>Capture aerial imagery to support mapping workflows and geographically referenced visual records.</p></div></article>
-        <article class="application-card"><div class="app-art survey-art"><div class="survey-grid"></div><span class="survey-cross">⌖</span></div><div><small>APPLICATION / 02</small><h3>Land surveying</h3><p>Support site observation, area documentation and survey planning.</p></div></article>
-        <article class="application-card"><div class="app-art infra-art"><div class="infra-lines"></div></div><div><small>APPLICATION / 03</small><h3>Infrastructure inspection</h3><p>Provide an aerial perspective for visual inspection of selected assets.</p></div></article>
-      </div>
-      <p class="fine-print">Applications shown represent intended use cases. Operational capability depends on payload integration, flight validation and applicable permissions.</p>
-    </section>
-
-
-    <section class="visual-section section-shell" id="visuals">
-      <div class="section-heading"><div><p class="eyebrow">04 / VISUAL FIELD NOTES</p><h2>From airframe<br><em>to aerial insight.</em></h2></div><p class="section-intro">A visual look at the aircraft, the mapping workflow and the environments aerial survey can help us understand.</p></div>
-      <div class="photo-mosaic">
-        <figure class="photo-tile photo-tall"><img src="assets/astra-real-aircraft.webp" alt="ASTRA quadplane prototype, top view" loading="lazy"><figcaption><span>ASTRA / AIRFRAME</span><b>Prototype development</b></figcaption></figure>
-        <figure class="photo-tile photo-wide"><img src="assets/mission-dashboard.webp" alt="Aerial mapping dashboard and survey interface concept" loading="lazy"><figcaption><span>MISSION SYSTEMS / CONCEPT</span><b>Survey planning & mapping interface</b></figcaption></figure>
-        <figure class="photo-tile"><img src="https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1000&q=85" alt="Drone in flight over a landscape" loading="lazy"><figcaption><span>FLIGHT OPERATIONS / REFERENCE</span><b>Uncrewed flight systems</b></figcaption></figure>
-        <figure class="photo-tile"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Wide natural terrain from an elevated viewpoint" loading="lazy"><figcaption><span>SURVEY TERRAIN / REFERENCE</span><b>Landscape observation</b></figcaption></figure>
-        <figure class="photo-tile photo-wide"><img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1400&q=85" alt="Aerial perspective over a forest landscape" loading="lazy"><figcaption><span>DATA CAPTURE / REFERENCE</span><b>Terrain and vegetation mapping</b></figcaption></figure>
-        <figure class="photo-tile"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85" alt="Electronics and circuit board detail" loading="lazy"><figcaption><span>AVIONICS / REFERENCE</span><b>Embedded electronics</b></figcaption></figure>
-        <figure class="photo-tile"><img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=85" alt="Engineering workshop and technical development" loading="lazy"><figcaption><span>ENGINEERING / REFERENCE</span><b>Build, integrate, validate</b></figcaption></figure>
-        <figure class="photo-tile"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1000&q=85" alt="Modern built environment from above" loading="lazy"><figcaption><span>APPLICATION / REFERENCE</span><b>Infrastructure survey</b></figcaption></figure>
-      </div>
-      <p class="photo-disclaimer">ASTRA-labelled images show project material. Other photographs are illustrative references, not photographs captured by the ASTRA aircraft. External reference images load from Unsplash when connected to the internet.</p>
-    </section>
-
-    <section class="journey-section" id="journey">
-      <div class="section-shell">
-        <div class="section-heading"><div><p class="eyebrow">05 / DEVELOPMENT JOURNEY</p><h2>From concept<br><em>to flight testing.</em></h2></div><p class="section-intro">An evolving engineering programme, shaped by design iterations, integration and testing.</p></div>
-        <div class="timeline">
-          <div class="timeline-item complete"><span class="timeline-dot"></span><small>PHASE 01</small><h3>Concept & configuration</h3><p>Mission definition and selection of the Quadplane lift + cruise architecture.</p><b>FOUNDATION</b></div>
-          <div class="timeline-item complete"><span class="timeline-dot"></span><small>PHASE 02</small><h3>CAD & engineering</h3><p>Aircraft geometry, component design and engineering development.</p><b>DESIGN DEVELOPMENT</b></div>
-          <div class="timeline-item active"><span class="timeline-dot"></span><small>PHASE 03</small><h3>Flight testing</h3><p>Evaluating the aircraft through testing and using observations to guide refinement.</p><b>CURRENT STAGE</b></div>
-          <div class="timeline-item future"><span class="timeline-dot"></span><small>PHASE 04</small><h3>Mapping workflow</h3><p>Future integration of mission imaging, data processing and mapping outputs.</p><b>NEXT DEVELOPMENT</b></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="team-section section-shell" id="team">
-      <div class="section-heading"><div><p class="eyebrow">06 / THE PEOPLE</p><h2>Different disciplines.<br><em>One shared mission.</em></h2></div><p class="section-intro">The ASTRA project brings together mechanical and electronics engineering.</p></div>
-      <div class="team-grid">
-        <article class="person-card"><div class="avatar">SK</div><small>MECHANICAL ENGINEERING · 2025</small><h3>Suyash Kshirsagar</h3><p>Aerodynamics & Flight Performance</p><a href="https://www.linkedin.com/in/suyash-kshirsagar-55488a423/" target="_blank" rel="noopener">LINKEDIN ↗</a></article>
-        <article class="person-card"><div class="avatar">AG</div><small>MECHANICAL ENGINEERING · 2025</small><h3>Aditya Giramkar</h3><p>Mechanical Design & Airframe Integration</p><a href="https://www.linkedin.com/in/aditya-giramkar-75276743b/" target="_blank" rel="noopener">LINKEDIN ↗</a></article>
-        <article class="person-card"><div class="avatar">PY</div><small>ENTC · 2023</small><h3>Poorinima Vidya Yuvraj</h3><p>Avionics & Electronics Integration</p><span>ASTRA TEAM</span></article>
-        <article class="person-card"><div class="avatar">AN</div><small>ENTC · 2024</small><h3>Aditi Nikam</h3><p>Embedded Systems & Communication</p><span>ASTRA TEAM</span></article>
-      </div>
-      <div class="guides">
-        <p class="eyebrow">PROJECT GUIDES</p>
-        <div><h3>Dr. Shrikant Mahadik</h3><span>PROJECT GUIDE</span></div>
-        <div><h3>Mayur Gawade</h3><span>PROJECT GUIDE</span></div>
-      </div>
-    </section>
-
-    <section class="closing-section" id="contact">
-      <div class="section-shell closing-inner">
-        <p class="eyebrow">07 / ASTRA · VPKBIET</p>
-        <h2>The next perspective<br>starts <em>above.</em></h2>
-        <p>ASTRA — a Quadplane VTOL UAV project focused on aerial mapping and surveying.</p>
-        <a class="closing-link" href="https://www.vpkbiet.org/" target="_blank" rel="noopener">VIDYA PRATISHTHAN'S KAMALNAYAN BAJAJ INSTITUTE OF ENGINEERING & TECHNOLOGY <span>↗</span></a>
-        <div class="closing-meta"><span>BARAmati · MAHARASHTRA · INDIA</span><span>ASTRA PROJECT / 2026</span></div>
-      </div>
-    </section>
-  </main>
-  <footer><a class="brand" href="#home">ASTRA<span>.</span></a><span>ENGINEERING FLIGHT. MAPPING POSSIBILITIES.</span><a href="#home">BACK TO TOP ↑</a></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<section id="journey"><h2>Development journey</h2><ol class="timeline"><li>Concept development</li><li>CAD and engineering</li><li>Manufacturing and assembly</li><li class="now">Flight testing <span>Current stage</span></li><li class="next">Future development</li></ol>
+<h3>Documentation</h3><ul id="docs"></ul></section>
+<section id="team"><h2>The team</h2><div class="cards people" id="people"></div></section>
+<section id="guides"><h2>Project guides</h2><div class="cards people" id="guidelist"></div></section>
+<section id="contact"><h2>Contact</h2><p class="lead">Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering and Technology (VPKBIET), Baramati, Maharashtra, India.</p><p id="mail"></p></section>
+</main><footer>ASTRA, a VPKBIET student project</footer>
+<script src="js/data.js"></script><script src="js/main.js"></script></body></html>

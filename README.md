@@ -1,29 +1,21 @@
-# ASTRA Website
+# ASTRA website
 
-A responsive, single-page project showcase for the ASTRA Quadplane VTOL UAV project.
+## Preview
+Open `index.html` in a browser.
 
-## Preview locally
-1. Extract the ZIP.
-2. Open `index.html` in a browser.
+## Edit
+Everything you will change often is in `js/data.js`. Use lowercase file names without spaces.
+Keep images in WebP or JPEG, about 1600 px wide and under 300 KB. Compress videos before adding them.
+Set `heroImage` to show the aircraft and its hotspots, then adjust each hotspot's `x` and `y`.
 
-For best results, use VS Code with the Live Server extension or run a local static server.
+## Host on GitHub Pages (free, HTTPS)
+1. Create a public GitHub repository named `astra`.
+2. Choose "Add file", then "Upload files". Drag in the contents of this folder, with `index.html` at the top level.
+3. Open Settings, Pages. Select "Deploy from a branch", `main`, `/ (root)`, and save.
+4. The site appears at `https://YOUR-USERNAME.github.io/astra/`.
 
-## Before publishing
-- Confirm team role descriptions with each member.
-- Replace initials placeholders with approved team portraits if desired.
-- Add actual CAD renders, flight-test photos and videos.
-- Verify all technical statements and milestones.
-- Add a public contact email if the team wants enquiries.
-- The hero currently uses the supplied ASTRA aircraft photograph.
-
-## Free hosting
-This is a static website and can be hosted on GitHub Pages at no cost for a public repository. A custom domain is optional and usually costs extra. The project contains no backend and does not require a server database.
-
-## Files
-- `index.html` — website content and structure
-- `styles.css` — visual design and responsive layout
-- `script.js` — intro animation, aircraft callouts and mobile navigation
-- `assets/astra-aircraft.webp` — supplied aircraft image
-
-## Expanded visual gallery
-The updated site includes a project aircraft image, a mapping-dashboard visual, and illustrative aerial/terrain/electronics/engineering photographs. The external reference photographs load from Unsplash and therefore require an internet connection. They are explicitly labelled as reference imagery, not ASTRA flight-test evidence.
+## QR code
+Generate a static QR code that contains your final URL directly (no redirect service).
+Keep the username and repository name unchanged after printing.
+Use a matte print at least 3 cm wide, and test it on several phones.
+Section links: `#aircraft`, `#engineering`, `#applications`, `#journey`, `#team`, `#guides`, `#contact`.
